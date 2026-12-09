@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 ENV PATH="/opt/scripts/:${PATH}"
 ENV USERLOG=/etc/samba/smbusers
